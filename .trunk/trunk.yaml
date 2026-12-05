@@ -96,9 +96,9 @@ lint:
     # Migrate migrates biome.jsonc and formats the files for the new version
     - biome@2.6.6! # datasource=npm depName=@biomejs/biome
     - git-diff-check
-    - shellcheck@0.11.0
-    - shfmt@3.14.1
-    - trufflehog@3.99.8
+    - shellcheck@0.12.0
+    - shfmt@3.15.0
+    - trufflehog@3.100.1
     # yamllint checks what Biome does not, as the quoted strings and the
     # values that YAML 1.1 reads otherwise
     - yamllint@1.38.0
